@@ -2,9 +2,9 @@
 
 # Introduction:
 
-The simple npu model proposed here only models a subset of modules and functionality implemented in actual network processors, Typically system level design in EDA starts from a high level functional model usually written in an SDL with a high level of abstraction, with timing annotation being introduced usually after functional validation of the model. 
+The simple npu model proposed here only models a subset of modules and functionality implemented in actual network processors, Typically system level design in EDA starts from a high level functional model usually written in a SDL with a sufficient high level of abstraction, with timing annotation being introduced later into the model usually after functional validation of the model. 
 
-This is where the pfpsim framework comes to aid a designer by providing meaningful modelling abstractions that allow to simplify the workflow when developing a model. 
+This is where the pfpsim framework comes to aid a designer by providing meaningful modelling abstractions that allow to simplify the workflow of developing a model. 
 
 ## Core-Concepts: 
 - SystemC
@@ -12,3 +12,4 @@ This is where the pfpsim framework comes to aid a designer by providing meaningf
 - Forwarding / Data Planes 
 - PFPSIM Workflow
  - We will be going over the PFPSIM Workflow in this tutorial, a quick refresher can be found [here]()
+- P4
