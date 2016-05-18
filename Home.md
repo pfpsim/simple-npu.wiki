@@ -6,10 +6,15 @@ The simple npu model proposed here only models a subset of modules and functiona
 
 This is where the pfpsim framework comes to aid a designer by providing meaningful modelling abstractions that allow to simplify the workflow of developing a model. 
 
-## Core-Concepts: 
-- SystemC
-- Transaction Level Modelling (TLM)
-- Forwarding / Data Planes 
-- PFPSIM Workflow
- - We will be going over the PFPSIM Workflow in this tutorial, a quick refresher can be found [here]()
-- P4
+### Core Concepts
+- [SystemC](https://en.wikipedia.org/wiki/SystemC)
+- [Transaction-Level Modelling (TLM)](https://en.wikipedia.org/wiki/Transaction-level_modeling)
+- [Forwarding plane](https://en.wikipedia.org/wiki/Forwarding_plane)
+- [Forwarding Architecture Description Language (FAD)](#Todo)
+- [PFPSIM Workflow](https://github.com/pfpsim/PFPSim)
+- [P4](https://github.com/p4lang)
+
+---
+
+#Overview of Model SubSystems
+![NPU-Fig](https://cloud.githubusercontent.com/assets/2020096/15341417/8cac3400-1c5c-11e6-9ea1-dee6014cfb41.PNG)
